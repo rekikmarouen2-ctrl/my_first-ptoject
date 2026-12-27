@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sky Tower</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="sign">Points: <span id="points">0</span></div>
+      <div class="sign">Height: <span id="height">0</span> m</div>
+      <div class="sign">Lives: <span id="lives">9</span></div>
+    </header>
+
+    <main id="game" class="bg0">
+      <div id="world">
+        <div id="base"></div>
+      </div>
+
+      <div id="mover" class="floor hidden"></div>
+
+      <div id="screen">
+        <h1>Sky Tower</h1>
+        <p id="info">Click or press Space to drop a floor.</p>
+        <button id="playButton">Play</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
